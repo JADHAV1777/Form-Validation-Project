@@ -1,0 +1,59 @@
+
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <title>Form Validation System</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="login.css">
+<link rel="icon" type="image/png" href="/login/favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/login/favicon/favicon.svg" />
+<link rel="shortcut icon" href="/login/favicon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/login/favicon/apple-touch-icon.png" />
+<link rel="manifest" href="/login/favicon/site.webmanifest" />
+
+
+ </head>
+ <body>
+
+ <div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+    <div class="container">
+        <h2 class="text-center mb-4">User Registration</h2>
+        <form id="registrationForm" novalidate>
+            <div class="mb-3">
+                <label for="fullname" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="fullname" required>
+                <span id="nameError" class="error-msg"></span>
+            </div>
+            <div class="mb-3">
+                <label for="emailid" class="form-label">Email ID</label>
+                <input type="email" class="form-control" id="emailid" required>
+                <span id="emailError" class="error-msg"></span>
+            </div>
+            <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" required>
+                <span id="phoneError" class="error-msg"></span>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" required>
+                <span id="passwordError" class="error-msg"></span>
+            </div>
+            <div class="mb-3">
+                <label for="confirmpassword" class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" id="confirmpassword" required>
+                <span id="confirmPasswordError" class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Register</button>
+        </form>
+    </div>
+    <script src="login.js"></script>
+ </body>
+ </html>
